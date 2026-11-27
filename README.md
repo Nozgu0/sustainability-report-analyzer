@@ -61,9 +61,7 @@ streamlit run app.py
 - Baseline year
 - Emissions scope
 
-## 🤍 Note
 
-The generated scores are preliminary indicators based on predefined rules. They do not represent definitive proof of misconduct or non-compliance.
 
 ---
 
