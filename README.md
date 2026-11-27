@@ -1,11 +1,7 @@
-# 🍵 Sustainability Report Analyzer
+# 🍵 Sürdürülebilirlik Raporu Analiz Platformu
 
 <p align="center">
-  <b>Understanding Sustainability Through Data</b>
-</p>
-
-<p align="center">
-  A simple platform for analyzing sustainability reports and evaluating environmental claims.
+  **Veriyle daha şeffaf bir sürdürülebilirlik anlayışı.**
 </p>
 
 <p align="center">
@@ -14,57 +10,71 @@
 
 ---
 
-## 🌱 About the Project
+## 🌱 Proje Hakkında
 
-Sustainability Report Analyzer is a Python-based application that analyzes corporate sustainability reports.
+Kurumsal sürdürülebilirlik raporlarını analiz etmek ve çevresel iddiaları belirli kriterler doğrultusunda değerlendirmek amacıyla geliştirilmiş Python tabanlı bir web uygulamasıdır.
 
-It identifies environmental claims and evaluates them using predefined criteria to highlight potential evidence gaps.
+PDF raporlarını inceleyerek potansiyel kanıt eksikliklerini tespit etmeyi ve analiz sonuçlarını anlaşılır hâle getirmeyi amaçlar.
 
-## 🍃 Features
+## 🍃 Özellikler
 
-- PDF report analysis
-- Environmental claim detection
-- Evidence criteria assessment
-- Rule-based risk scoring
-- Excel report export
+- PDF raporlarından metin çıkarma
+- Çevresel iddiaları tespit etme
+- Kanıt kriterlerini değerlendirme
+- Kural tabanlı risk puanlaması
+- Excel formatında analiz çıktısı oluşturma
 
-## 🌿 Technologies
+## 🌿 Değerlendirme Kriterleri
 
-| Technology | Purpose |
+- Ölçülebilir çevresel hedefler
+- Hedef tarihleri ve zaman çizelgeleri
+- Bütçe ve yatırım bilgileri
+- Bağımsız doğrulama
+- Referans alınan baz yıl
+- Emisyon kapsamları
+
+## ☁️ Kullanılan Teknolojiler
+
+| Teknoloji | Kullanım Amacı |
 |---|---|
-| Python | Core development |
-| Streamlit | Web interface |
-| PyMuPDF | PDF text extraction |
-| Pandas | Data analysis |
-| OpenPyXL | Excel export |
+| Python | Uygulama geliştirme |
+| Streamlit | Web arayüzü |
+| PyMuPDF | PDF metin çıkarımı |
+| Pandas | Veri analizi |
+| OpenPyXL | Excel çıktısı |
 
-## ☁️ Getting Started
+## 🌾 Kurulum
 
-**1. Install dependencies**
+**1. Projeyi bilgisayarınıza indirin:**
+
+```bash
+git clone https://github.com/GITHUB_KULLANICI_ADIN/sustainability-report-analyzer.git
+```
+
+**2. Proje klasörüne girin:**
+
+```bash
+cd sustainability-report-analyzer
+```
+
+**3. Gerekli kütüphaneleri yükleyin:**
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**2. Run the application**
+**4. Uygulamayı başlatın:**
 
 ```bash
 streamlit run app.py
 ```
 
-## 🌾 Assessment Criteria
+## 🤍 Önemli Not
 
-- Measurable environmental targets
-- Target dates and timelines
-- Budget and investment information
-- Independent verification
-- Baseline year
-- Emissions scope
-
-
+Analiz sonuçları, önceden tanımlanmış kurallara dayalı ön değerlendirme göstergeleridir. Kesin bir uygunsuzluk veya yanıltıcı beyan kanıtı olarak yorumlanmamalıdır.
 
 ---
 
 <p align="center">
-  Made with care & curiosity 🌱
+  🌱 Merakla ve özenle geliştirildi.
 </p>
