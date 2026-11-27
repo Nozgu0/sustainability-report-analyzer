@@ -1,51 +1,72 @@
-# Greenwashing Avcısı
+# 🍵 Sustainability Report Analyzer
 
-PDF sürdürülebilirlik raporlarında çevresel iddiaları bulup kanıt unsurlarını tarayan basit bir Streamlit web uygulaması.
+<p align="center">
+  <b>Understanding Sustainability Through Data</b>
+</p>
 
-## Özellikler
-- PDF yükleme ve PyMuPDF ile metin çıkarma
-- Çevresel iddiaları anahtar kelime tabanlı tarama
-- Her iddia için sayısal hedef, tarih, bütçe, doğrulama, baz yıl ve emisyon kapsamı kontrolü
-- 0–100 arası açıklanabilir risk sinyali
-- Risk düzeyine göre filtreleme
-- Excel analiz raporu indirme
-- Yeşil, mavi ve beyaz arayüz
+<p align="center">
+  A simple platform for analyzing sustainability reports and evaluating environmental claims.
+</p>
 
-## Kurulum
+<p align="center">
+  Python · Streamlit · Pandas · PyMuPDF
+</p>
 
-Python 3.10 veya üzeri önerilir.
+---
+
+## 🌱 About the Project
+
+Sustainability Report Analyzer is a Python-based application that analyzes corporate sustainability reports.
+
+It identifies environmental claims and evaluates them using predefined criteria to highlight potential evidence gaps.
+
+## 🍃 Features
+
+- PDF report analysis
+- Environmental claim detection
+- Evidence criteria assessment
+- Rule-based risk scoring
+- Excel report export
+
+## 🌿 Technologies
+
+| Technology | Purpose |
+|---|---|
+| Python | Core development |
+| Streamlit | Web interface |
+| PyMuPDF | PDF text extraction |
+| Pandas | Data analysis |
+| OpenPyXL | Excel export |
+
+## ☁️ Getting Started
+
+**1. Install dependencies**
 
 ```bash
-# Proje klasörüne gir
-cd greenwashing-avcisi
-
-# Sanal ortam oluştur (önerilir)
-python -m venv .venv
-
-# Windows
-.venv\Scripts\activate
-
-# macOS / Linux
-source .venv/bin/activate
-
-# Paketleri yükle
 pip install -r requirements.txt
+```
 
-# Uygulamayı başlat
+**2. Run the application**
+
+```bash
 streamlit run app.py
 ```
 
-Tarayıcıda genellikle `http://localhost:8501` adresi açılır.
+## 🌾 Assessment Criteria
 
-## Kullanım
-1. PDF raporunu yükle.
-2. Analiz tamamlanınca risk metriklerini incele.
-3. İddia kartlarını açarak eksik kanıtları kontrol et.
-4. Excel raporunu indir.
+- Measurable environmental targets
+- Target dates and timelines
+- Budget and investment information
+- Independent verification
+- Baseline year
+- Emissions scope
 
-## Bilinen sınırlamalar
-- Bu sürüm OCR içermez; taranmış/görüntü tabanlı PDF'lerden metin çıkaramayabilir.
-- İddia tespiti anahtar kelime tabanlıdır; eş anlamlıları veya farklı dillerdeki tüm ifadeleri yakalayamaz.
-- Kontroller cümle bazındadır. Bir hedefin tarihi veya bütçesi raporun başka bölümünde açıklanmışsa ilişkilendirilemeyebilir.
-- Risk puanı bir doğruluk/aldatma kararı değildir; rapordaki kanıt görünürlüğüne ilişkin ön tarama sinyalidir.
-- Üretim sürümünde NLP modeli, OCR, sayfa/cümle kaynak gösterimi, hedef eşleştirme ve insan denetimi eklenmelidir.
+## 🤍 Note
+
+The generated scores are preliminary indicators based on predefined rules. They do not represent definitive proof of misconduct or non-compliance.
+
+---
+
+<p align="center">
+  Made with care & curiosity 🌱
+</p>
