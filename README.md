@@ -1,7 +1,7 @@
 # 🍵 Sürdürülebilirlik Raporu Analiz Platformu
 
 <p align="center">
-  **Veriyle daha şeffaf bir sürdürülebilirlik anlayışı.**
+  <img src="gw.png" width="850">
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@ Kurumsal sürdürülebilirlik raporlarını analiz etmek ve çevresel iddiaları
 
 PDF raporlarını inceleyerek potansiyel kanıt eksikliklerini tespit etmeyi ve analiz sonuçlarını anlaşılır hâle getirmeyi amaçlar.
 
-## 🍃 Özellikler
+## Özellikler
 
 - PDF raporlarından metin çıkarma
 - Çevresel iddiaları tespit etme
@@ -69,12 +69,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 🤍 Önemli Not
+## Önemli Not
 
 Analiz sonuçları, önceden tanımlanmış kurallara dayalı ön değerlendirme göstergeleridir. Kesin bir uygunsuzluk veya yanıltıcı beyan kanıtı olarak yorumlanmamalıdır.
-
----
-
-<p align="center">
-  🌱 Merakla ve özenle geliştirildi.
-</p>
